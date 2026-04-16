@@ -1,0 +1,1 @@
+let paisCorreto="Brasil",paisCliente=prompt("Em que país você nasceu ? "),messageSuccess="Você pode continuar a pesquisa",messageError="Você não pode continuar essa pesquisa";paisCorreto==paisCliente?alert(messageSuccess):alert(messageError);
