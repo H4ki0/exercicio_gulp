@@ -1,0 +1,28 @@
+@use 'variables';
+
+body {
+    background-color: variables.$colorBody;
+    text-align: center;
+}
+
+.container {
+    overflow: hidden;
+    max-width: 840px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+
+}
+.container img {
+    height: 180px;
+    width: 180px;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+ul li {
+    list-style: none;
+    float: left;
+    margin-right: 10px;
+    justify-content: space-between;
+}
